@@ -1,340 +1,488 @@
 {
-  "rules": [
-    {
-      "re": "^Settings › (.+)$",
-      "to": "设置 › $1"
-    },
-    {
-      "re": "^Issues › Assigned$",
-      "to": "议题 › 已分配"
-    },
-    {
-      "re": "^Issues › Created$",
-      "to": "议题 › 已创建"
-    },
-    {
-      "re": "^Issues › Subscribed$",
-      "to": "议题 › 已订阅"
-    },
-    {
-      "re": "^Issues › Activity$",
-      "to": "议题 › 活动"
-    },
-    {
-      "re": "^(.+) › Overview$",
-      "to": "$1 › 概览"
-    },
-    {
-      "re": "^(.+) › All issues$",
-      "to": "$1 › 所有议题"
-    },
-    {
-      "re": "^(.+) › Cycles$",
-      "to": "$1 › 周期"
-    },
-    {
-      "re": "^(.+) › Cycle (\\d+)$",
-      "to": "$1 › 周期 $2"
-    },
-    {
-      "re": "^(.+) › Projects$",
-      "to": "$1 › 项目"
-    },
-    {
-      "re": "^(.+) › Issues$",
-      "to": "$1 › 议题"
-    },
-    {
-      "re": "^(.+) › My automations$",
-      "to": "$1 › 我的自动化"
-    },
-    {
-      "re": "^(.+) Workspace Menu$",
-      "to": "$1 工作区菜单"
-    },
-    {
-      "re": "^Created (.+)$",
-      "to": "创建于 $1"
-    },
-    {
-      "re": "^Updated (.+)$",
-      "to": "更新于 $1"
-    },
-    {
-      "re": "^Edited (.+)$",
-      "to": "编辑于 $1"
-    },
-    {
-      "re": "^Joined (.+)$",
-      "to": "加入于 $1"
-    },
-    {
-      "re": "^Last seen (.+)$",
-      "to": "最后在线 $1"
-    },
-    {
-      "re": "^Navigated to (.+)$",
-      "to": "已导航到 $1"
-    },
-    {
-      "re": "^Change cycle end date: (.+)$",
-      "to": "更改周期结束日期：$1"
-    },
-    {
-      "re": "^Change cycle start date: (.+)$",
-      "to": "更改周期开始日期：$1"
-    },
-    {
-      "re": "^(.+), last update (.+)$",
-      "to": "$1，最后更新于 $2"
-    },
-    {
-      "re": "^(\\d+) members?$",
-      "to": "$1 名成员"
-    },
-    {
-      "re": "^(\\d+)% of scope added after start of cycle\\.$",
-      "to": "周期开始后添加了 $1% 的范围。"
-    },
-    {
-      "re": "^(\\d+)% cycle success\\. Learn how cycle success is calculated\\.$",
-      "to": "$1% 周期成功率。了解如何计算周期成功率。"
-    },
-    {
-      "re": "^Milestone (.+)\\. Progress: (\\d+)%\\.$",
-      "to": "里程碑 $1。进度：$2%。"
-    },
-    {
-      "re": "^Model: (.+)$",
-      "to": "模型：$1"
-    },
-    {
-      "re": "^(.+)\\. Progress: (\\d+)%\\.$",
-      "to": "$1。进度：$2%。"
-    },
-    {
-      "re": "^Add to (.+) home$",
-      "to": "添加到 $1 主页"
-    },
-    {
-      "re": "^Avatar of (.+)$",
-      "to": "$1 的头像"
-    },
-    {
-      "re": "^Assigned to (.+)$",
-      "to": "已分配给 $1"
-    },
-    {
-      "re": "^Open milestone (.+)$",
-      "to": "打开里程碑 $1"
-    },
-    {
-      "re": "^Open (\\d+) comments?$",
-      "to": "打开 $1 条评论"
-    },
-    {
-      "re": "^(\\d+) comments?$",
-      "to": "$1 条评论"
-    },
-    {
-      "re": "^(\\d+) drafts?$",
-      "to": "$1 个草稿"
-    },
-    {
-      "re": "^(\\d+) issues?$",
-      "to": "$1 个议题"
-    },
-    {
-      "re": "^(\\d+) projects?$",
-      "to": "$1 个项目"
-    },
-    {
-      "re": "^(\\d+) teams?$",
-      "to": "$1 个团队"
-    },
-    {
-      "re": "^(\\d+) labels?$",
-      "to": "$1 个标签"
-    },
-    {
-      "re": "^(\\d+) statuses$",
-      "to": "$1 个状态"
-    },
-    {
-      "re": "^(\\d+) status$",
-      "to": "$1 个状态"
-    },
-    {
-      "re": "^(\\d+) automations?$",
-      "to": "$1 个自动化"
-    },
-    {
-      "re": "^(\\d+) views?$",
-      "to": "$1 个视图"
-    },
-    {
-      "re": "^(\\d+) cycles?$",
-      "to": "$1 个周期"
-    },
-    {
-      "re": "^(\\d+) milestones?$",
-      "to": "$1 个里程碑"
-    },
-    {
-      "re": "^(\\d+) documents?$",
-      "to": "$1 篇文档"
-    },
-    {
-      "re": "^(\\$[\\d.,]+) remaining$",
-      "to": "剩余 $1"
-    },
-    {
-      "re": "^Free for all users · (\\d+) users?$",
-      "to": "所有用户免费 · $1 位用户"
-    },
-    {
-      "re": "^(\\d+)\\s?min ago$",
-      "to": "$1 分钟前"
-    },
-    {
-      "re": "^(\\d+)\\s?min$",
-      "to": "$1 分钟"
-    },
-    {
-      "re": "^(\\d+)m ago$",
-      "to": "$1 分钟前"
-    },
-    {
-      "re": "^(\\d+)h ago$",
-      "to": "$1 小时前"
-    },
-    {
-      "re": "^(\\d+)d ago$",
-      "to": "$1 天前"
-    },
-    {
-      "re": "^(\\d+)w ago$",
-      "to": "$1 周前"
-    },
-    {
-      "re": "^(\\d+)mo ago$",
-      "to": "$1 个月前"
-    },
-    {
-      "re": "^(\\d+)y ago$",
-      "to": "$1 年前"
-    },
-    {
-      "re": "^you created (.+)$",
-      "to": "你创建于 $1"
-    },
-    {
-      "re": "^you updated (.+)$",
-      "to": "你更新于 $1"
-    },
-    {
-      "re": "^· Authorized by (.+)$",
-      "to": "· 授权者：$1"
-    },
-    {
-      "re": "^Initiatives › All initiatives$",
-      "to": "倡议 › 所有倡议"
-    },
-    {
-      "re": "^Initiatives › Active$",
-      "to": "倡议 › 活跃"
-    },
-    {
-      "re": "^Initiatives › Planned$",
-      "to": "倡议 › 计划"
-    },
-    {
-      "re": "^Mon (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
-      "to": "周一 "
-    },
-    {
-      "re": "^Tue (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
-      "to": "周二 "
-    },
-    {
-      "re": "^Wed (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
-      "to": "周三 "
-    },
-    {
-      "re": "^Thu (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
-      "to": "周四 "
-    },
-    {
-      "re": "^Fri (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
-      "to": "周五 "
-    },
-    {
-      "re": "^Sat (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
-      "to": "周六 "
-    },
-    {
-      "re": "^Sun (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
-      "to": "周日 "
-    },
-    {
-      "re": "\\bJan(?:uary)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "1月$1日"
-    },
-    {
-      "re": "\\bFeb(?:ruary)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "2月$1日"
-    },
-    {
-      "re": "\\bMar(?:ch)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "3月$1日"
-    },
-    {
-      "re": "\\bApr(?:il)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "4月$1日"
-    },
-    {
-      "re": "\\bMay (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "5月$1日"
-    },
-    {
-      "re": "\\bJun(?:e)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "6月$1日"
-    },
-    {
-      "re": "\\bJul(?:y)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "7月$1日"
-    },
-    {
-      "re": "\\bAug(?:ust)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "8月$1日"
-    },
-    {
-      "re": "\\bSep(?:t(?:ember)?)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "9月$1日"
-    },
-    {
-      "re": "\\bOct(?:ober)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "10月$1日"
-    },
-    {
-      "re": "\\bNov(?:ember)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "11月$1日"
-    },
-    {
-      "re": "\\bDec(?:ember)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
-      "to": "12月$1日"
-    },
-    {
-      "re": "(\\d{1,2}月\\d{1,2}日), (\\d{4})\\b",
-      "to": "$1，$2年"
-    },
-    {
-      "re": "(\\d{1,2}月\\d{1,2}日), '(\\d{2})\\b",
-      "to": "$1，20$2年"
-    },
-    {
-      "re": "^Connect (.+) integration$",
-      "to": "连接 $1 集成"
-    }
-  ]
+ "rules": [
+  {
+   "re": "^Settings › (.+)$",
+   "to": "设置 › $1"
+  },
+  {
+   "re": "^Issues › Assigned$",
+   "to": "议题 › 已分配"
+  },
+  {
+   "re": "^Issues › Created$",
+   "to": "议题 › 已创建"
+  },
+  {
+   "re": "^Issues › Subscribed$",
+   "to": "议题 › 已订阅"
+  },
+  {
+   "re": "^Issues › Activity$",
+   "to": "议题 › 活动"
+  },
+  {
+   "re": "^(.+) › Overview$",
+   "to": "$1 › 概览"
+  },
+  {
+   "re": "^(.+) › All issues$",
+   "to": "$1 › 所有议题"
+  },
+  {
+   "re": "^(.+) › Cycles$",
+   "to": "$1 › 周期"
+  },
+  {
+   "re": "^(.+) › Cycle (\\d+)$",
+   "to": "$1 › 周期 $2"
+  },
+  {
+   "re": "^(.+) › Projects$",
+   "to": "$1 › 项目"
+  },
+  {
+   "re": "^(.+) › Issues$",
+   "to": "$1 › 议题"
+  },
+  {
+   "re": "^(.+) › My automations$",
+   "to": "$1 › 我的自动化"
+  },
+  {
+   "re": "^(.+) Workspace Menu$",
+   "to": "$1 工作区菜单"
+  },
+  {
+   "re": "^Created (.+)$",
+   "to": "创建于 $1"
+  },
+  {
+   "re": "^Updated (.+)$",
+   "to": "更新于 $1"
+  },
+  {
+   "re": "^Edited (.+)$",
+   "to": "编辑于 $1"
+  },
+  {
+   "re": "^Joined (.+)$",
+   "to": "加入于 $1"
+  },
+  {
+   "re": "^Last seen (.+)$",
+   "to": "最后在线 $1"
+  },
+  {
+   "re": "^Navigated to (.+)$",
+   "to": "已导航到 $1"
+  },
+  {
+   "re": "^Change cycle end date: (.+)$",
+   "to": "更改周期结束日期：$1"
+  },
+  {
+   "re": "^Change cycle start date: (.+)$",
+   "to": "更改周期开始日期：$1"
+  },
+  {
+   "re": "^(.+), last update (.+)$",
+   "to": "$1，最后更新于 $2"
+  },
+  {
+   "re": "^(\\d+) members?$",
+   "to": "$1 名成员"
+  },
+  {
+   "re": "^(\\d+)% of scope added after start of cycle\\.$",
+   "to": "周期开始后添加了 $1% 的范围。"
+  },
+  {
+   "re": "^(\\d+)% cycle success\\. Learn how cycle success is calculated\\.$",
+   "to": "$1% 周期成功率。了解如何计算周期成功率。"
+  },
+  {
+   "re": "^Milestone (.+)\\. Progress: (\\d+)%\\.$",
+   "to": "里程碑 $1。进度：$2%。"
+  },
+  {
+   "re": "^Model: (.+)$",
+   "to": "模型：$1"
+  },
+  {
+   "re": "^(.+)\\. Progress: (\\d+)%\\.$",
+   "to": "$1。进度：$2%。"
+  },
+  {
+   "re": "^Add to (.+) home$",
+   "to": "添加到 $1 主页"
+  },
+  {
+   "re": "^Avatar of (.+)$",
+   "to": "$1 的头像"
+  },
+  {
+   "re": "^Assigned to (.+)$",
+   "to": "已分配给 $1"
+  },
+  {
+   "re": "^Open milestone (.+)$",
+   "to": "打开里程碑 $1"
+  },
+  {
+   "re": "^Open (\\d+) comments?$",
+   "to": "打开 $1 条评论"
+  },
+  {
+   "re": "^(\\d+) comments?$",
+   "to": "$1 条评论"
+  },
+  {
+   "re": "^(\\d+) drafts?$",
+   "to": "$1 个草稿"
+  },
+  {
+   "re": "^(\\d+) issues?$",
+   "to": "$1 个议题"
+  },
+  {
+   "re": "^(\\d+) projects?$",
+   "to": "$1 个项目"
+  },
+  {
+   "re": "^(\\d+) teams?$",
+   "to": "$1 个团队"
+  },
+  {
+   "re": "^(\\d+) labels?$",
+   "to": "$1 个标签"
+  },
+  {
+   "re": "^(\\d+) statuses$",
+   "to": "$1 个状态"
+  },
+  {
+   "re": "^(\\d+) status$",
+   "to": "$1 个状态"
+  },
+  {
+   "re": "^(\\d+) automations?$",
+   "to": "$1 个自动化"
+  },
+  {
+   "re": "^(\\d+) views?$",
+   "to": "$1 个视图"
+  },
+  {
+   "re": "^(\\d+) cycles?$",
+   "to": "$1 个周期"
+  },
+  {
+   "re": "^(\\d+) milestones?$",
+   "to": "$1 个里程碑"
+  },
+  {
+   "re": "^(\\d+) documents?$",
+   "to": "$1 篇文档"
+  },
+  {
+   "re": "^(\\$[\\d.,]+) remaining$",
+   "to": "剩余 $1"
+  },
+  {
+   "re": "^Free for all users · (\\d+) users?$",
+   "to": "所有用户免费 · $1 位用户"
+  },
+  {
+   "re": "^(\\d+)\\s?min ago$",
+   "to": "$1 分钟前"
+  },
+  {
+   "re": "^(\\d+)\\s?min$",
+   "to": "$1 分钟"
+  },
+  {
+   "re": "^(\\d+)m ago$",
+   "to": "$1 分钟前"
+  },
+  {
+   "re": "^(\\d+)h ago$",
+   "to": "$1 小时前"
+  },
+  {
+   "re": "^(\\d+)d ago$",
+   "to": "$1 天前"
+  },
+  {
+   "re": "^(\\d+)w ago$",
+   "to": "$1 周前"
+  },
+  {
+   "re": "^(\\d+)mo ago$",
+   "to": "$1 个月前"
+  },
+  {
+   "re": "^(\\d+)y ago$",
+   "to": "$1 年前"
+  },
+  {
+   "re": "^you created (.+)$",
+   "to": "你创建于 $1"
+  },
+  {
+   "re": "^you updated (.+)$",
+   "to": "你更新于 $1"
+  },
+  {
+   "re": "^· Authorized by (.+)$",
+   "to": "· 授权者：$1"
+  },
+  {
+   "re": "^Initiatives › All initiatives$",
+   "to": "倡议 › 所有倡议"
+  },
+  {
+   "re": "^Initiatives › Active$",
+   "to": "倡议 › 活跃"
+  },
+  {
+   "re": "^Initiatives › Planned$",
+   "to": "倡议 › 计划"
+  },
+  {
+   "re": "^Mon (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
+   "to": "周一 "
+  },
+  {
+   "re": "^Tue (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
+   "to": "周二 "
+  },
+  {
+   "re": "^Wed (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
+   "to": "周三 "
+  },
+  {
+   "re": "^Thu (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
+   "to": "周四 "
+  },
+  {
+   "re": "^Fri (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
+   "to": "周五 "
+  },
+  {
+   "re": "^Sat (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
+   "to": "周六 "
+  },
+  {
+   "re": "^Sun (?=(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))",
+   "to": "周日 "
+  },
+  {
+   "re": "\\bJan(?:uary)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "1月$1日"
+  },
+  {
+   "re": "\\bFeb(?:ruary)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "2月$1日"
+  },
+  {
+   "re": "\\bMar(?:ch)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "3月$1日"
+  },
+  {
+   "re": "\\bApr(?:il)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "4月$1日"
+  },
+  {
+   "re": "\\bMay (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "5月$1日"
+  },
+  {
+   "re": "\\bJun(?:e)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "6月$1日"
+  },
+  {
+   "re": "\\bJul(?:y)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "7月$1日"
+  },
+  {
+   "re": "\\bAug(?:ust)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "8月$1日"
+  },
+  {
+   "re": "\\bSep(?:t(?:ember)?)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "9月$1日"
+  },
+  {
+   "re": "\\bOct(?:ober)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "10月$1日"
+  },
+  {
+   "re": "\\bNov(?:ember)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "11月$1日"
+  },
+  {
+   "re": "\\bDec(?:ember)? (\\d{1,2})(?:st|nd|rd|th)?\\b(?=$|,)",
+   "to": "12月$1日"
+  },
+  {
+   "re": "(\\d{1,2}月\\d{1,2}日), (\\d{4})\\b",
+   "to": "$1，$2年"
+  },
+  {
+   "re": "(\\d{1,2}月\\d{1,2}日), '(\\d{2})\\b",
+   "to": "$1，20$2年"
+  },
+  {
+   "re": "^Connect (.+) integration$",
+   "to": "连接 $1 集成"
+  },
+  {
+   "re": "^(\\d+) results?$",
+   "to": "$1 条结果"
+  },
+  {
+   "re": "^(\\d+) public documents?$",
+   "to": "$1 篇公开文档"
+  },
+  {
+   "re": "^(\\d+) levels?$",
+   "to": "$1 级"
+  },
+  {
+   "re": "^(\\d+) pipelines?$",
+   "to": "$1 条流水线"
+  },
+  {
+   "re": "(\\d+) seconds? ago\\b",
+   "to": "$1 秒前"
+  },
+  {
+   "re": "(\\d+) minutes? ago\\b",
+   "to": "$1 分钟前"
+  },
+  {
+   "re": "(\\d+) hours? ago\\b",
+   "to": "$1 小时前"
+  },
+  {
+   "re": "(\\d+) days? ago\\b",
+   "to": "$1 天前"
+  },
+  {
+   "re": "(\\d+) weeks? ago\\b",
+   "to": "$1 周前"
+  },
+  {
+   "re": "(\\d+) months? ago\\b",
+   "to": "$1 个月前"
+  },
+  {
+   "re": "(\\d+) years? ago\\b",
+   "to": "$1 年前"
+  },
+  {
+   "re": "^Document metadata; Created (.+); Owned by (.+)$",
+   "to": "文档信息；创建于 $1；所有者：$2"
+  },
+  {
+   "re": "^Document metadata; Updated (.+); Owned by (.+)$",
+   "to": "文档信息；更新于 $1；所有者：$2"
+  },
+  {
+   "re": "^New document in the (.+) team$",
+   "to": "在 $1 团队中新建文档"
+  },
+  {
+   "re": "^Open sub-issues of (.+)$",
+   "to": "打开 $1 的子议题"
+  },
+  {
+   "re": "^Draggable item (.+) was moved over droppable area (.+)\\.$",
+   "to": "可拖动项 $1 已移动到可放置区域 $2。"
+  },
+  {
+   "re": "^Jan (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "1月$1日 $2"
+  },
+  {
+   "re": "^Feb (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "2月$1日 $2"
+  },
+  {
+   "re": "^Mar (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "3月$1日 $2"
+  },
+  {
+   "re": "^Apr (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "4月$1日 $2"
+  },
+  {
+   "re": "^May (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "5月$1日 $2"
+  },
+  {
+   "re": "^Jun (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "6月$1日 $2"
+  },
+  {
+   "re": "^Jul (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "7月$1日 $2"
+  },
+  {
+   "re": "^Aug (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "8月$1日 $2"
+  },
+  {
+   "re": "^Sep (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "9月$1日 $2"
+  },
+  {
+   "re": "^Oct (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "10月$1日 $2"
+  },
+  {
+   "re": "^Nov (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "11月$1日 $2"
+  },
+  {
+   "re": "^Dec (\\d{1,2}) at (\\d{1,2}:\\d{2})$",
+   "to": "12月$1日 $2"
+  },
+  {
+   "re": "^Select ([^\\s]+)$",
+   "to": "选择 $1"
+  },
+  {
+   "re": "^moved issue$",
+   "to": "移动了议题"
+  },
+  {
+   "re": "^moved to$",
+   "to": "移动到"
+  },
+  {
+   "re": "^moved$",
+   "to": "移动了"
+  },
+  {
+   "re": "^changed status from$",
+   "to": "将状态从"
+  },
+  {
+   "re": "^, then to$",
+   "to": "，然后到"
+  },
+  {
+   "re": "^from$",
+   "to": "从"
+  },
+  {
+   "re": "^to$",
+   "to": "到"
+  },
+  {
+   "re": "^Sub-issue of$",
+   "to": "所属议题"
+  }
+ ]
 }
