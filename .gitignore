@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller
+build/
+
+# 工具自身的运行数据（不在仓库内）
+state.json
+backups/
+
+# 编辑器
+.vscode/
+.idea/
